@@ -2,12 +2,12 @@
   flake.nixosModules.hyprland = {pkgs, lib, ...}: {
     programs.hyprland = {
       enable = true;
-      package = self.packages.${pkgs.stdenv.hostPlatform.system}.myHyprland;
+      package = self.packages.${pkgs.stdenv.hostPlatform.system}.hyprland;
     };
   };
 
   perSystem = { pkgs, lib, ... }: {
-    packages.myHyprland = inputs.wrapper-modules.lib.wrapPackage (
+    packages.hyprland = inputs.wrapper-modules.lib.wrapPackage (
       { config, lib, wlib, ... }:
       let
         confName = "hyprland.lua";

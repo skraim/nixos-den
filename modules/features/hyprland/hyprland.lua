@@ -1,17 +1,18 @@
 -- settings.curve
 hl.curve("fast-stiff", {
-  ["dampening"] = 16.5,
-  ["mass"] = 1,
-  ["stiffness"] = 90,
-  ["type"] = "spring"
+  -- dampening = 16.5,
+  dampening = 10.5,
+  mass = 1,
+  stiffness = 90,
+  type = "spring"
 })
 
 -- settings.animation
 hl.animation({
-  ["enabled"] = true,
-  ["leaf"] = "global",
-  ["speed"] = 1,
-  ["spring"] = "fast-stiff"
+  enabled = true,
+  leaf = "global",
+  speed = 1,
+  spring = "fast-stiff"
 })
 hl.animation({
   ["enabled"] = true,
